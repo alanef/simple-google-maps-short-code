@@ -1,4 +1,7 @@
 == Changelog ==
+= Unreleased =
+* Changed: tested up to WordPress 7.2
+
 = 1.8.4 =
 * Fixed: "Allow & Continue" on the opt-in screen subscribed nobody and recorded you as opted out; it now subscribes you as intended
 * Fixed: the settings notice could not be dismissed and kept coming back on every page load
