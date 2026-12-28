@@ -1,5 +1,5 @@
 == Changelog ==
-= Unreleased =
+= 1.8.5 =
 * Changed: tested up to WordPress 7.2
 
 = 1.8.4 =
